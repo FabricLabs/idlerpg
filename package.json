@@ -44,14 +44,14 @@
   },
   "homepage": "https://github.com/FabricLabs/idlerpg#readme",
   "dependencies": {
-    "@fabric/core": "FabricLabs/fabric#feature/testnet5",
+    "@fabric/core": "FabricLabs/fabric#feature/bindings",
     "@fabric/rpg": "FabricLabs/rpg#feature/passport"
   },
   "devDependencies": {
-    "c8": "12.0.0",
+    "c8": "=12.0.0",
     "http-server": "14.1.1",
-    "jsdoc": "4.0.5",
-    "mocha": "12.0.3"
+    "jsdoc": "=4.0.5",
+    "mocha": "=12.0.3"
   },
   "overrides": {
     "glob@>=9.0.0 <14.0.2": "=14.0.6",
